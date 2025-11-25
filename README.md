@@ -1,0 +1,1 @@
+# dailytarotproject2
